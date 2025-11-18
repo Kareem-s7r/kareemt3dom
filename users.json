@@ -1,0 +1,62 @@
+{
+    "user1": {
+        "code": "code123",
+        "device_id": null,
+        "is_active": true,
+        "full_name": "محمد أحمد"
+    },
+    "user2": {
+        "code": "code456",
+        "device_id": "99b24cdc857b139ef5f7a92547496c31",
+        "is_active": true,
+        "full_name": "أحمد محمود"
+    },
+    "user3": {
+        "code": "code789",
+        "device_id": null,
+        "is_active": true,
+        "full_name": "ياسمين علي"
+    },
+    "user4": {
+        "code": "code101",
+        "device_id": null,
+        "is_active": true,
+        "full_name": "فاطمة حسن"
+    },
+    "user5": {
+        "code": "code112",
+        "device_id": null,
+        "is_active": true,
+        "full_name": "خالد إبراهيم"
+    },
+    "user6": {
+        "code": "code131",
+        "device_id": null,
+        "is_active": true,
+        "full_name": "سارة محمد"
+    },
+    "user7": {
+        "code": "code415",
+        "device_id": null,
+        "is_active": true,
+        "full_name": "عمر عبدالله"
+    },
+    "user8": {
+        "code": "code161",
+        "device_id": null,
+        "is_active": true,
+        "full_name": "نورا سعيد"
+    },
+    "user9": {
+        "code": "code718",
+        "device_id": null,
+        "is_active": true,
+        "full_name": "يوسف كمال"
+    },
+    "user10": {
+        "code": "code919",
+        "device_id": null,
+        "is_active": true,
+        "full_name": "لمى رضا"
+    }
+}
